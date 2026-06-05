@@ -32,7 +32,7 @@
 
 **Installation:**
 ```bash
-git clone https://github.com/YOUR_GITHUB_USERNAME/restaurant-order-python.git
+git clone https://github.com/littlenewprogrammer123/restaurant-order-python.git
 cd restaurant-order-python
 python -m venv venv
 venv\Scripts\activate        # Windows
@@ -49,6 +49,9 @@ uvicorn app.main:app --reload --host 0.0.0.0 --port 8000
 - `GET http://localhost:8000/docs` — Interactive Swagger UI documentation
 
 **Same sample response structure as PHP project above.**
+
+**Cart UI Mockup Screenshot:**
+![Cart UI Mockup](cart_screenshot.png)
 
 **Security implemented:**
 - SQLAlchemy ORM only (no raw SQL)
@@ -70,4 +73,4 @@ uvicorn app.main:app --reload --host 0.0.0.0 --port 8000
 AI coding assistance was used for boilerplate (project structure, ORM model scaffolding, Pydantic schema generation). Business logic (split payment calculation, refund handling, balance_due computation) was written and verified manually.
 
 ---
-**GitHub:** https://github.com/YOUR_GITHUB_USERNAME/restaurant-order-python
+**GitHub:** https://github.com/littlenewprogrammer123/restaurant-order-python
